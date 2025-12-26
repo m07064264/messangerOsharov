@@ -1,5 +1,5 @@
 package com.example.messenger53_1
-
+//https://github.com/Andriolly/Messenger_53-1
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
